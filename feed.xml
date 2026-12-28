@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><title>OpenPanel vulnerability feed</title><id>urn:openpanel-vulnfeed</id>
-<link href="https://openpanel.com/security/vulnerabilities/"/><updated>2026-12-28T04:44:03+00:00</updated>
+<link href="https://openpanel.com/security/vulnerabilities/"/><updated>2026-12-28T14:14:34+00:00</updated>
 <entry><id>urn:openpanel-vulnfeed:CVE-2026-31789|corentinth/it-tools:latest|libcrypto3</id><title>[CRITICAL] corentinth/it-tools:latest: CVE-2026-31789</title>
 <updated>2026-12-28T04:44:03+00:00</updated><link href="https://avd.aquasec.com/nvd/cve-2026-31789"/><summary>Affects our version. libcrypto3 3.3.2-r0, fixed in 3.3.7-r0. openssl: OpenSSL: Heap buffer overflow on 32-bit systems from large X.509 certificate processing</summary></entry>
 <entry><id>urn:openpanel-vulnfeed:CVE-2026-31789|corentinth/it-tools:latest|libssl3</id><title>[CRITICAL] corentinth/it-tools:latest: CVE-2026-31789</title>
