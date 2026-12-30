@@ -1,5 +1,414 @@
 [
 {
+"key": "CVE-2026-111497|ghcr.io/open-webui/open-webui:main|pyarrow",
+"id": "CVE-2026-111497",
+"component": "ghcr.io/open-webui/open-webui:main",
+"source": "trivy",
+"title": "brotli: Out-of-Bounds Write in Google Brotli Decoder",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "pyarrow",
+"installed": "20.0.0",
+"fixed": "26.0.1",
+"detail": "pyarrow 20.0.0, fixed in 26.0.1",
+"url": "https://avd.aquasec.com/nvd/cve-2026-111497",
+"published": "2026-10-22T14:17:37.19Z",
+"aliases": [],
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-p9q2-3w37-w9wr|mobile-app|minimatch",
+"id": "GHSA-p9q2-3w37-w9wr",
+"aliases": [
+"CVE-2026-162207"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "minimatch 11.0.12, fixed in 11.0.25",
+"url": "https://osv.dev/vulnerability/GHSA-p9q2-3w37-w9wr",
+"published": "2026-12-30T00:40:10Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-2c5r-wgj8-9fr5|mobile-app|node-forge",
+"id": "GHSA-2c5r-wgj8-9fr5",
+"aliases": [
+"CVE-2026-159085"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: pem.decode() reads a different PEM message than other parsers",
+"severity": "LOW",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.5.0",
+"url": "https://osv.dev/vulnerability/GHSA-2c5r-wgj8-9fr5",
+"published": "2026-12-30T00:50:51Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-2j99-9xr9-8qvj|mobile-app|node-forge",
+"id": "GHSA-2j99-9xr9-8qvj",
+"aliases": [
+"CVE-2026-161308"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: Incomplete PKCS#7 padding validation in RC2 decryption",
+"severity": "LOW",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-2j99-9xr9-8qvj",
+"published": "2026-12-29T23:29:42Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-3749-gxg9-4qm7|mobile-app|node-forge",
+"id": "GHSA-3749-gxg9-4qm7",
+"aliases": [
+"CVE-2026-161318"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-3749-gxg9-4qm7",
+"published": "2026-12-29T18:33:08Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-4f2g-8g52-xpr2|mobile-app|node-forge",
+"id": "GHSA-4f2g-8g52-xpr2",
+"aliases": [
+"CVE-2026-161320"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain()",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-4f2g-8g52-xpr2",
+"published": "2026-12-29T18:04:57Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-6jp5-wpxx-g65c|mobile-app|node-forge",
+"id": "GHSA-6jp5-wpxx-g65c",
+"aliases": [
+"CVE-2026-159083"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: Denial of service via many signature checks in certificate chain verification",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.5.0",
+"url": "https://osv.dev/vulnerability/GHSA-6jp5-wpxx-g65c",
+"published": "2026-12-30T00:49:31Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-6pgf-8pq2-6hv6|mobile-app|node-forge",
+"id": "GHSA-6pgf-8pq2-6hv6",
+"aliases": [
+"CVE-2026-161292"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: Denial of service via unbounded PBE iteration counts in PKCS#12 and encrypted private keys",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-6pgf-8pq2-6hv6",
+"published": "2026-12-29T23:34:25Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-7748-3pxh-4r6r|mobile-app|node-forge",
+"id": "GHSA-7748-3pxh-4r6r",
+"aliases": [
+"CVE-2026-161314"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: TLS crash on resuming a session whose handshake did not complete",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-7748-3pxh-4r6r",
+"published": "2026-12-29T18:47:15Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-7v6x-962f-pq9p|mobile-app|node-forge",
+"id": "GHSA-7v6x-962f-pq9p",
+"aliases": [
+"CVE-2026-161286"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: TLS certificate verification bypass when replies are processed synchronously",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.6",
+"url": "https://osv.dev/vulnerability/GHSA-7v6x-962f-pq9p",
+"published": "2026-12-30T00:45:55Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-c2f4-jhh5-6jxf|mobile-app|node-forge",
+"id": "GHSA-c2f4-jhh5-6jxf",
+"aliases": [
+"CVE-2026-161312"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: Prototype pollution in forge.form.serialize() via form field names",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-c2f4-jhh5-6jxf",
+"published": "2026-12-29T18:48:06Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-c8g7-6j84-27x3|mobile-app|node-forge",
+"id": "GHSA-c8g7-6j84-27x3",
+"aliases": [
+"CVE-2026-161305"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: ASN.1 OID arcs not validated as decimal numbers in asn1.oidToDer",
+"severity": "LOW",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-c8g7-6j84-27x3",
+"published": "2026-12-29T23:30:55Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-ch2x-r546-f75q|mobile-app|node-forge",
+"id": "GHSA-ch2x-r546-f75q",
+"aliases": [
+"CVE-2026-161306"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: Denial of service in RSA key generation with an even public exponent or an invalid key size",
+"severity": "LOW",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-ch2x-r546-f75q",
+"published": "2026-12-29T23:19:58Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-fmgx-xj44-xhxr|mobile-app|node-forge",
+"id": "GHSA-fmgx-xj44-xhxr",
+"aliases": [
+"CVE-2026-161304"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: RSA public-key operations accept keys of any size",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-fmgx-xj44-xhxr",
+"published": "2026-12-29T23:30:19Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-fx9c-v7fv-x2gr|mobile-app|node-forge",
+"id": "GHSA-fx9c-v7fv-x2gr",
+"aliases": [
+"CVE-2026-161317"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: X.509 name constraints bypass via directoryName string types",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-fx9c-v7fv-x2gr",
+"published": "2026-12-29T18:38:17Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-g43v-85q5-vxpx|mobile-app|node-forge",
+"id": "GHSA-g43v-85q5-vxpx",
+"aliases": [
+"CVE-2026-161290"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": " Forge: Name constraints bypass via a trailing dot in host names in verifyCertificateChain()",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-g43v-85q5-vxpx",
+"published": "2026-12-29T23:36:24Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-gf9w-p28v-g2cc|mobile-app|node-forge",
+"id": "GHSA-gf9w-p28v-g2cc",
+"aliases": [
+"CVE-2026-161285"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.6",
+"url": "https://osv.dev/vulnerability/GHSA-gf9w-p28v-g2cc",
+"published": "2026-12-30T00:48:15Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-hvfg-x766-5wj9|mobile-app|node-forge",
+"id": "GHSA-hvfg-x766-5wj9",
+"aliases": [
+"CVE-2026-161291"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: ASN.1 quadratic parsing time via BIT STRING decoding",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-hvfg-x766-5wj9",
+"published": "2026-12-29T23:34:48Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-m29p-c7xq-xwj3|mobile-app|node-forge",
+"id": "GHSA-m29p-c7xq-xwj3",
+"aliases": [
+"CVE-2026-161319"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-m29p-c7xq-xwj3",
+"published": "2026-12-29T18:06:34Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-mvv2-m5qf-cfcc|mobile-app|node-forge",
+"id": "GHSA-mvv2-m5qf-cfcc",
+"aliases": [
+"CVE-2026-161315"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-mvv2-m5qf-cfcc",
+"published": "2026-12-29T18:43:35Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-v534-89xw-5wvm|mobile-app|node-forge",
+"id": "GHSA-v534-89xw-5wvm",
+"aliases": [
+"CVE-2026-161288"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: Name constraints bypass via wildcard dNSNames in verifyCertificateChain()",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-v534-89xw-5wvm",
+"published": "2026-12-29T23:35:34Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-w9q8-q27m-pgqx|mobile-app|node-forge",
+"id": "GHSA-w9q8-q27m-pgqx",
+"aliases": [
+"CVE-2026-161283"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: TLS client certificate requirement bypass via session resumption",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.6",
+"url": "https://osv.dev/vulnerability/GHSA-w9q8-q27m-pgqx",
+"published": "2026-12-30T00:47:04Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-wh4r-fjr5-fj52|mobile-app|node-forge",
+"id": "GHSA-wh4r-fjr5-fj52",
+"aliases": [
+"CVE-2026-161284"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: TLS server certificate verification bypass via sessions of other hosts",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.6",
+"url": "https://osv.dev/vulnerability/GHSA-wh4r-fjr5-fj52",
+"published": "2026-12-30T00:46:16Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-x728-49rf-gm68|mobile-app|node-forge",
+"id": "GHSA-x728-49rf-gm68",
+"aliases": [
+"CVE-2026-161316"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-x728-49rf-gm68",
+"published": "2026-12-29T18:40:44Z",
+"first_seen": "2026-12-30T12:49:54+00:00",
+"status": "open"
+},
+{
 "key": "GHSA-4f24-j528-49r3|mobile-app|node-forge",
 "id": "GHSA-4f24-j528-49r3",
 "aliases": [

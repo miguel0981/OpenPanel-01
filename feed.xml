@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><title>OpenPanel vulnerability feed</title><id>urn:openpanel-vulnfeed</id>
-<link href="https://openpanel.com/security/vulnerabilities/"/><updated>2026-12-29T13:30:49+00:00</updated>
+<link href="https://openpanel.com/security/vulnerabilities/"/><updated>2026-12-30T12:49:54+00:00</updated>
+<entry><id>urn:openpanel-vulnfeed:CVE-2026-111497|ghcr.io/open-webui/open-webui:main|pyarrow</id><title>[CRITICAL] ghcr.io/open-webui/open-webui:main: CVE-2026-111497</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://avd.aquasec.com/nvd/cve-2026-111497"/><summary>Affects our version. pyarrow 20.0.0, fixed in 26.0.1. brotli: Out-of-Bounds Write in Google Brotli Decoder</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-p9q2-3w37-w9wr|mobile-app|minimatch</id><title>[MEDIUM] mobile-app: GHSA-p9q2-3w37-w9wr</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-p9q2-3w37-w9wr"/><summary>Affects our version. minimatch 11.0.12, fixed in 11.0.25. minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-2c5r-wgj8-9fr5|mobile-app|node-forge</id><title>[LOW] mobile-app: GHSA-2c5r-wgj8-9fr5</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-2c5r-wgj8-9fr5"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.5.0. Forge: pem.decode() reads a different PEM message than other parsers</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-2j99-9xr9-8qvj|mobile-app|node-forge</id><title>[LOW] mobile-app: GHSA-2j99-9xr9-8qvj</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-2j99-9xr9-8qvj"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: Incomplete PKCS#7 padding validation in RC2 decryption</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-3749-gxg9-4qm7|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-3749-gxg9-4qm7</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-3749-gxg9-4qm7"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-4f2g-8g52-xpr2|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-4f2g-8g52-xpr2</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-4f2g-8g52-xpr2"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain()</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-6jp5-wpxx-g65c|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-6jp5-wpxx-g65c</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-6jp5-wpxx-g65c"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.5.0. Forge: Denial of service via many signature checks in certificate chain verification</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-6pgf-8pq2-6hv6|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-6pgf-8pq2-6hv6</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-6pgf-8pq2-6hv6"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: Denial of service via unbounded PBE iteration counts in PKCS#12 and encrypted private keys</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-7748-3pxh-4r6r|mobile-app|node-forge</id><title>[MEDIUM] mobile-app: GHSA-7748-3pxh-4r6r</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-7748-3pxh-4r6r"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: TLS crash on resuming a session whose handshake did not complete</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-7v6x-962f-pq9p|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-7v6x-962f-pq9p</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-7v6x-962f-pq9p"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.6. Forge: TLS certificate verification bypass when replies are processed synchronously</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-c2f4-jhh5-6jxf|mobile-app|node-forge</id><title>[MEDIUM] mobile-app: GHSA-c2f4-jhh5-6jxf</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-c2f4-jhh5-6jxf"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: Prototype pollution in forge.form.serialize() via form field names</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-c8g7-6j84-27x3|mobile-app|node-forge</id><title>[LOW] mobile-app: GHSA-c8g7-6j84-27x3</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-c8g7-6j84-27x3"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: ASN.1 OID arcs not validated as decimal numbers in asn1.oidToDer</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-ch2x-r546-f75q|mobile-app|node-forge</id><title>[LOW] mobile-app: GHSA-ch2x-r546-f75q</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-ch2x-r546-f75q"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: Denial of service in RSA key generation with an even public exponent or an invalid key size</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-fmgx-xj44-xhxr|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-fmgx-xj44-xhxr</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-fmgx-xj44-xhxr"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: RSA public-key operations accept keys of any size</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-fx9c-v7fv-x2gr|mobile-app|node-forge</id><title>[MEDIUM] mobile-app: GHSA-fx9c-v7fv-x2gr</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-fx9c-v7fv-x2gr"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: X.509 name constraints bypass via directoryName string types</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-g43v-85q5-vxpx|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-g43v-85q5-vxpx</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-g43v-85q5-vxpx"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5.  Forge: Name constraints bypass via a trailing dot in host names in verifyCertificateChain()</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-gf9w-p28v-g2cc|mobile-app|node-forge</id><title>[MEDIUM] mobile-app: GHSA-gf9w-p28v-g2cc</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-gf9w-p28v-g2cc"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.6. Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-hvfg-x766-5wj9|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-hvfg-x766-5wj9</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-hvfg-x766-5wj9"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: ASN.1 quadratic parsing time via BIT STRING decoding</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-m29p-c7xq-xwj3|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-m29p-c7xq-xwj3</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-m29p-c7xq-xwj3"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-mvv2-m5qf-cfcc|mobile-app|node-forge</id><title>[MEDIUM] mobile-app: GHSA-mvv2-m5qf-cfcc</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-mvv2-m5qf-cfcc"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-v534-89xw-5wvm|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-v534-89xw-5wvm</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-v534-89xw-5wvm"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: Name constraints bypass via wildcard dNSNames in verifyCertificateChain()</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-w9q8-q27m-pgqx|mobile-app|node-forge</id><title>[MEDIUM] mobile-app: GHSA-w9q8-q27m-pgqx</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-w9q8-q27m-pgqx"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.6. Forge: TLS client certificate requirement bypass via session resumption</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-wh4r-fjr5-fj52|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-wh4r-fjr5-fj52</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-wh4r-fjr5-fj52"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.6. Forge: TLS server certificate verification bypass via sessions of other hosts</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-x728-49rf-gm68|mobile-app|node-forge</id><title>[MEDIUM] mobile-app: GHSA-x728-49rf-gm68</title>
+<updated>2026-12-30T12:49:54+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-x728-49rf-gm68"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty</summary></entry>
 <entry><id>urn:openpanel-vulnfeed:GHSA-4f24-j528-49r3|mobile-app|node-forge</id><title>[LOW] mobile-app: GHSA-4f24-j528-49r3</title>
 <updated>2026-12-29T13:30:49+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-4f24-j528-49r3"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.5.0. Forge: Certificates can be changed without invalidating their signature through another encoding</summary></entry>
 <entry><id>urn:openpanel-vulnfeed:GHSA-8vcw-c7rf-mfwq|mobile-app|node-forge</id><title>[LOW] mobile-app: GHSA-8vcw-c7rf-mfwq</title>
