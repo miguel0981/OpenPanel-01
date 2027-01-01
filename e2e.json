@@ -38,27 +38,39 @@
   {
    "panel": "openpanel",
    "label": "User panel (OpenPanel)",
-   "started": "2026-12-25T20:32:37.427Z",
-   "duration_s": 1455,
-   "passed": 862,
-   "failed": 3,
+   "started": "2027-01-01T14:58:04.650Z",
+   "duration_s": 1597,
+   "passed": 1002,
+   "failed": 6,
    "flaky": 0,
-   "skipped": 82,
-   "total": 947,
-   "commit": "7cb386b",
-   "run_url": "https://github.com/stefanpejcic/OpenPanel/actions/runs/51843471500",
+   "skipped": 94,
+   "total": 1102,
+   "commit": "057bf31",
+   "run_url": "https://github.com/stefanpejcic/OpenPanel/actions/runs/53154234526",
    "failed_tests": [
     {
-     "file": "java.spec.ts",
-     "title": "2. install app"
+     "file": "serial/rtl.spec.ts",
+     "title": "Arabic mirrors the pages, not the code on them"
     },
     {
-     "file": "lib/cms.ts",
-     "title": "moodle: restore that backup"
+     "file": "api_other_account.spec.ts",
+     "title": "the other account didn't change"
     },
     {
-     "file": "waf.spec.ts",
-     "title": "waf on/off and disabled rules for domain"
+     "file": "domain_redirect_hsts.spec.ts",
+     "title": "HSTS on and off sends and removes the header"
+    },
+    {
+     "file": "phone.spec.ts",
+     "title": "no page is wider than the screen"
+    },
+    {
+     "file": "sites_scan.spec.ts",
+     "title": "the scan offers a site that is only on the disk and lists it"
+    },
+    {
+     "file": "webserver_reload.spec.ts",
+     "title": "websites answer after a reload while a slow request is running"
     }
    ]
   }
