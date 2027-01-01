@@ -3,31 +3,35 @@
   {
    "panel": "openadmin",
    "label": "Admin panel (OpenAdmin)",
-   "started": "2026-12-25T15:54:39.857Z",
-   "duration_s": 3499,
-   "passed": 642,
-   "failed": 4,
+   "started": "2027-01-01T07:54:39.805Z",
+   "duration_s": 4461,
+   "passed": 798,
+   "failed": 5,
    "flaky": 0,
-   "skipped": 35,
-   "total": 681,
-   "commit": "aab4f48",
-   "run_url": "https://github.com/stefanpejcic/openadmin/actions/runs/51810076800",
+   "skipped": 70,
+   "total": 873,
+   "commit": "340bcdc",
+   "run_url": "https://github.com/stefanpejcic/openadmin/actions/runs/53109410189",
    "failed_tests": [
     {
-     "file": "reboot.spec.ts",
-     "title": "reboot"
+     "file": "login_page.spec.ts",
+     "title": "the login page asks for a passkey only after the button"
+    },
+    {
+     "file": "reseller_features.spec.ts",
+     "title": "users of the reseller see it in OpenPanel, others don't"
+    },
+    {
+     "file": "settings_defaults.spec.ts",
+     "title": "the user panel shows the new default PHP version"
     },
     {
      "file": "terminal.spec.ts",
-     "title": "terminal page loads for an admin user with expected UI elements"
+     "title": "a turned off terminal opens a page with the reason in both panels"
     },
     {
-     "file": "terminal.spec.ts",
-     "title": "wrong password is rejected and keeps the terminal closed"
-    },
-    {
-     "file": "terminal.spec.ts",
-     "title": "correct password opens the terminal"
+     "file": "user_setup_wizard.spec.ts",
+     "title": "a new account starts on the first step, with the panel's own logo"
     }
    ]
   },
